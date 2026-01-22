@@ -1,0 +1,16 @@
+{
+  "token": "your-token-here",
+  "devices": {
+    "desktop": {
+      "address": "00:11:22:33:44:55",
+      "via-interface": "br-lan"
+    },
+    "server": {
+      "address": "AA:BB:CC:DD:EE:FF"
+    },
+    "laptop": {
+      "address": "11:22:33:44:55:66",
+      "via-interface": "br-lan"
+    }
+  }
+}
